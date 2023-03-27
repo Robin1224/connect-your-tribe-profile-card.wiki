@@ -1,5 +1,3 @@
-# 📝 Definitions of done:
-
 ### ✅ - _Je hebt je visitekaartje gemaakt met Node_
 
 Het visitekaartje is geschreven in Node, te zien in bijvoorbeeld het index.js bestand:
